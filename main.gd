@@ -2,6 +2,8 @@ extends Control
 
 func _ready():
 	update_screen()
+	if Whyjoboverfun.cashcow >= Whyjoboverfun.returncost:
+		thisistheendgame("You're going back home!!!!")
 
 func update_screen():
 	$VBoxContainer/sun.text = "Day " + str(Whyjoboverfun.day)
@@ -17,12 +19,8 @@ func _on_jobjobjob_pressed() -> void:
 	if Whyjoboverfun.monsterjuiced < 40:
 		$VBoxContainer/Message.text = "You're way too tired, hit the hay alr!"
 		return
-	Whyjoboverfun.cashcow += 55
 	Whyjoboverfun.monsterjuiced -= 40
-	$VBoxContainer/Message.text = "wow, thats some moolah (+$55!)"
-	update_screen()
-	if Whyjoboverfun.cashcow >= Whyjoboverfun.returncost:
-		thisistheendgame("You got your ticket back home!")
+	get_tree().change_scene_to_file("res://dishes.tscn")
 
 func _on_mimimimi_pressed():
 	if Whyjoboverfun.day == Whyjoboverfun.deadline:
