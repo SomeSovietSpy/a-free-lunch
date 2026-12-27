@@ -23,6 +23,7 @@ func _on_mimimimi_pressed():
 		thisistheendgame("ran out of time, enjoy your new life here! (if you survive)")
 		return
 	Whyjoboverfun.day += 1
+	Whyjoboverfun.sorts_left = 10
 	if Whyjoboverfun.cashcow >= 25:
 		Whyjoboverfun.cashcow -= 25
 		Whyjoboverfun.monsterjuiced = 100

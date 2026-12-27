@@ -25,3 +25,27 @@ func new_item():
 		$invent_my_ory.text = MATS.pick_random()
 	else:
 		$invent_my_ory.text = JUNK.pick_random()
+
+func sort_item(picked_good):
+	if picked_good != is_good:
+		$whateverimessageisonandroid.text = "Nuh uh, wrong choice buddy, you just wasted a load."
+		next_load()
+		return
+	done +=1
+	if done == 8:
+		Whyjoboverfun.cashcow += 25
+		$whateverimessageisonandroid.text = "You just got 25 whole dollars!"
+		next_load()
+	else:
+		new_item()
+
+func _input(event):
+	if event is InputEventKey and event.pressed and not event.echo:
+		if event.keycode == KEY_RIGHT or event.keycode == KEY_D:
+			sort_item(true)
+		elif event.keycode == KEY_LEFT or event.keycode == KEY_A:
+			sort_item(false)
+
+func _process(_delta):
+	$wheelthebarrow.position.y = lerp(50.0, 500.0, $im_in_2_secs.time_left / $im_in_2_secs.wait_time)
+	$inform_me_about_the_trip_alr.text = "Sorted: " + str(done) + " /8   Loads left: " + str(Whyjoboverfun.sorts_left) + "   Money: $" + str(Whyjoboverfun.cashcow)

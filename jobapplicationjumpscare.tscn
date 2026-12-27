@@ -36,7 +36,7 @@ text = "Demolition ($55)"
 
 [node name="mmmyummyfloatingwheelbarrow" type="Button" parent="containmycenterbro/manthisvboxissocontainer" unique_id=981032271]
 layout_mode = 2
-text = "Construction ($25/Item!)"
+text = "Construction ($25/Load!)"
 
 [node name="cowardswayout" type="Button" parent="containmycenterbro/manthisvboxissocontainer" unique_id=1654744962]
 layout_mode = 2
