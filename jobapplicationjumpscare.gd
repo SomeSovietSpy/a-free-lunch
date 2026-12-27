@@ -34,7 +34,7 @@ func _on_mmmyummyfloatingwheelbarrow_pressed() -> void:
 		msg.text = "You're way too tired for this bs, go to sleep"
 		return
 	Whyjoboverfun.monsterjuiced -= 40
-	get_tree().change_scene_to_file("res://construction.tscn")
+	get_tree().change_scene_to_file("res://whentheyconandstruct.tscn")
 # (fixed on 27/12/26 ) fix the coming soon part and build the damn minigames
 
 func _on_cowardswayout_pressed() -> void:
