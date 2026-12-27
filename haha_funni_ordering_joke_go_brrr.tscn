@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://dtrofnp1i4q3f"]
+
+[ext_resource type="Script" uid="uid://8crd2lvj2ky" path="res://haha_funni_ordering_joke_go_brrr.gd" id="1_5d642"]
+
+[node name="haha funni ordering joke go brrr" type="Control" unique_id=364792095]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5d642")
+
+[node name="why ts look like mc crafting table" type="CenterContainer" parent="." unique_id=2026654156]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="when they v on my box so i container" type="VBoxContainer" parent="why ts look like mc crafting table" unique_id=1238727154]
+layout_mode = 2
+
+[node name="titled player bobby fischer" type="Label" parent="why ts look like mc crafting table/when they v on my box so i container" unique_id=1324873539]
+layout_mode = 2
+text = "A Free Lunch?"
+
+[node name="play chess alr" type="Button" parent="why ts look like mc crafting table/when they v on my box so i container" unique_id=1412988264]
+layout_mode = 2
+text = "Play"
+
+[node name="dont know? larp it" type="Button" parent="why ts look like mc crafting table/when they v on my box so i container" unique_id=836161203]
+layout_mode = 2
+text = "How to Play?"
+
+[node name="will help me go to japan" type="Label" parent="why ts look like mc crafting table/when they v on my box so i container" unique_id=2029144700]
+layout_mode = 2
+text = "Help"
+
+[connection signal="pressed" from="why ts look like mc crafting table/when they v on my box so i container/play chess alr" to="." method="_on_play_chess_alr_pressed"]
+[connection signal="pressed" from="why ts look like mc crafting table/when they v on my box so i container/dont know? larp it" to="." method="_on_dont_know_larp_it_pressed"]
