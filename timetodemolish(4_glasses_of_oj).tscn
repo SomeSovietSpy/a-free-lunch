@@ -1,12 +1,16 @@
 [gd_scene format=3 uid="uid://cp8agstd0k2lq"]
 
+[ext_resource type="Script" uid="uid://cmhjh70fnfke7" path="res://timetodemolish(4_glasses_of_oj).gd" id="1_4e4qa"]
+
 [node name="timetodemolish(4_glasses_of_OJ)" type="Control" unique_id=14786692]
+visible = false
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_4e4qa")
 
 [node name="thatonestorewiththebigredball" type="Label" parent="." unique_id=724132308]
 layout_mode = 0
@@ -49,53 +53,53 @@ offset_bottom = 40.0
 
 [node name="redfish" type="ColorRect" parent="vroomvroom" unique_id=1933162139]
 layout_mode = 0
-offset_right = 80.0
-offset_bottom = 30.0
+offset_right = 120.0
+offset_bottom = 70.0
 color = Color(0.5996094, 0.0062461216, 0, 1)
 
 [node name="bluefish" type="ColorRect" parent="vroomvroom" unique_id=403867111]
 layout_mode = 0
-offset_right = 80.0
-offset_bottom = 30.0
+offset_right = 120.0
+offset_bottom = 70.0
 color = Color(0.03529412, 0, 0.654902, 1)
 
 [node name="greenfish" type="ColorRect" parent="vroomvroom" unique_id=1024403847]
 layout_mode = 0
-offset_right = 80.0
-offset_bottom = 30.0
+offset_right = 120.0
+offset_bottom = 70.0
 color = Color(0.2509687, 1, 0, 1)
 
 [node name="pinkfish" type="ColorRect" parent="vroomvroom" unique_id=26933889]
 layout_mode = 0
-offset_right = 80.0
-offset_bottom = 30.0
+offset_right = 120.0
+offset_bottom = 70.0
 color = Color(0.828125, 0.0786064, 0.6866471, 1)
 
 [node name="limefish" type="ColorRect" parent="vroomvroom" unique_id=1239541090]
 layout_mode = 0
-offset_right = 80.0
-offset_bottom = 30.0
+offset_right = 120.0
+offset_bottom = 70.0
 color = Color(0.6133374, 0.921875, 0.00067547616, 1)
 
 [node name="purplefish" type="ColorRect" parent="vroomvroom" unique_id=961400310]
 layout_mode = 0
-offset_right = 80.0
-offset_bottom = 30.0
+offset_right = 120.0
+offset_bottom = 70.0
 color = Color(0.5597042, 0, 0.8652344, 1)
 
 [node name="orangefish" type="ColorRect" parent="vroomvroom" unique_id=1217152198]
 layout_mode = 0
-offset_right = 80.0
-offset_bottom = 30.0
+offset_right = 120.0
+offset_bottom = 70.0
 color = Color(1, 0.58836585, 0.05418724, 1)
 
 [node name="blackfish" type="ColorRect" parent="vroomvroom" unique_id=909761156]
 layout_mode = 0
-offset_right = 80.0
-offset_bottom = 30.0
+offset_right = 120.0
+offset_bottom = 70.0
 color = Color(0.109375, 0.109375, 0.109375, 1)
 
 [node name="mag_neato" type="ColorRect" parent="." unique_id=1199769971]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 80.0
+offset_bottom = 30.0
