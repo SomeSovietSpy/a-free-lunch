@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://cmhjh70fnfke7" path="res://timetodemolish(4_glasses_of_oj).gd" id="1_4e4qa"]
 
 [node name="timetodemolish(4_glasses_of_OJ)" type="Control" unique_id=14786692]
-visible = false
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -34,7 +33,7 @@ offset_right = 60.0
 offset_bottom = 103.0
 
 [node name="keepwatchbuddyboy" type="Timer" parent="." unique_id=1108570906]
-wait_time = 30.0
+wait_time = 7.0
 one_shot = true
 autostart = true
 

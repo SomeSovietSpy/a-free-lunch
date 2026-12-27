@@ -44,10 +44,10 @@ func _input(event):
 				if car.get_global_rect().has_point(mouse):
 					held = car
 					return
-				elif $crushthecan.get_global_rect().has_point(mouse):
-					crush(held)
-				else:
-					held = null
+		elif $crushthecan.get_global_rect().has_point(mouse):
+			crush(held)
+		else:
+			held = null
 
 func crush(car):
 	held = null

@@ -11,7 +11,11 @@ func _on_mmmyummy_45_dollars_pressed() -> void:
 
 
 func _on_mmmyummybrokencars_pressed() -> void:
-	$containmycenterbro/manthisvboxissocontainer/imessage.text = "Coming soon man, have sum patience"
+	if Whyjoboverfun.monsterjuiced < 40:
+		$containmycenterbro/manthisvboxissocontainer/imessage.text = "You're way too tired for this bs, go to sleep"
+		return
+	Whyjoboverfun.monsterjuiced -= 40
+	get_tree().change_scene_to_file("res://timetodemolish(4_glasses_of_oj).tscn")
 
 func _on_mmmyummyfloatingwheelbarrow_pressed() -> void:
 	$containmycenterbro/manthisvboxissocontainer/imessage.text = "Coming soon man, have sum patience"
