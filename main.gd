@@ -16,10 +16,6 @@ func thisistheendgame(words):
 	$VBoxContainer/mimimimi.disabled = true
 
 func _on_jobjobjob_pressed() -> void:
-	if Whyjoboverfun.monsterjuiced < 40:
-		$VBoxContainer/Message.text = "You're way too tired, hit the hay alr!"
-		return
-	Whyjoboverfun.monsterjuiced -= 40
 	get_tree().change_scene_to_file("res://jobapplicationjumpscare.tscn")
 
 func _on_mimimimi_pressed():
