@@ -1,9 +1,50 @@
 [gd_scene format=3 uid="uid://bffj5kyu22uyo"]
 
-[node name="Control" type="Control" unique_id=396445548]
+[ext_resource type="Script" uid="uid://c2lrvjp02wl6e" path="res://whentheyconandstruct.gd" id="1_hrupw"]
+
+[node name="bobthebuilder" type="Control" unique_id=396445548]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_hrupw")
+
+[node name="invent_my_ory" type="Label" parent="." unique_id=1367091061]
+layout_mode = 0
+offset_left = 480.0
+offset_top = 280.0
+offset_right = 520.0
+offset_bottom = 347.0
+theme_override_font_sizes/font_size = 48
+
+[node name="inform_me_about_the_trip_alr" type="Label" parent="." unique_id=1587359128]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 60.0
+offset_bottom = 43.0
+
+[node name="whateverimessageisonandroid" type="Label" parent="." unique_id=911775083]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 60.0
+offset_right = 60.0
+offset_bottom = 83.0
+
+[node name="helpmepls" type="Label" parent="." unique_id=396054171]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Press A to move the junk away, and press the D to move materials into the wheelbarrow"
+
+[node name="wheelthebarrow" type="ColorRect" parent="." unique_id=879454857]
+layout_mode = 0
+offset_left = 980.0
+offset_top = 500.0
+offset_right = 1080.0
+offset_bottom = 570.0
+
+[node name="im_in_2_secs" type="Timer" parent="." unique_id=1100619364]
+one_shot = true
