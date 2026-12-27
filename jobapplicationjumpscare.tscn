@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://dftlpwb1bkt3l"]
+
+[ext_resource type="Script" uid="uid://cc8iyoc0r03sc" path="res://jobapplicationjumpscare.gd" id="1_7h6ku"]
+
+[node name="jobapplicationjumpscare" type="Control" unique_id=149874138]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7h6ku")
+
+[node name="containmycenterbro" type="CenterContainer" parent="." unique_id=1174730453]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="manthisvboxissocontainer" type="VBoxContainer" parent="containmycenterbro" unique_id=1789763418]
+layout_mode = 2
+
+[node name="imessage" type="Label" parent="containmycenterbro/manthisvboxissocontainer" unique_id=754981740]
+layout_mode = 2
+text = "Choose one to do"
+
+[node name="mmmyummy45dollars" type="Button" parent="containmycenterbro/manthisvboxissocontainer" unique_id=1375687546]
+layout_mode = 2
+text = "Dishes ( Upto $45 )"
+
+[node name="mmmyummybrokencars" type="Button" parent="containmycenterbro/manthisvboxissocontainer" unique_id=1569711306]
+layout_mode = 2
+text = "Demolition ($55)"
+
+[node name="mmmyummyfloatingwheelbarrow" type="Button" parent="containmycenterbro/manthisvboxissocontainer" unique_id=981032271]
+layout_mode = 2
+text = "Construction ($25/Item!)"
+
+[node name="cowardswayout" type="Button" parent="containmycenterbro/manthisvboxissocontainer" unique_id=1654744962]
+layout_mode = 2
+text = "Go Back"
+
+[connection signal="pressed" from="containmycenterbro/manthisvboxissocontainer/mmmyummy45dollars" to="." method="_on_mmmyummy_45_dollars_pressed"]
+[connection signal="pressed" from="containmycenterbro/manthisvboxissocontainer/mmmyummybrokencars" to="." method="_on_mmmyummybrokencars_pressed"]
+[connection signal="pressed" from="containmycenterbro/manthisvboxissocontainer/mmmyummyfloatingwheelbarrow" to="." method="_on_mmmyummyfloatingwheelbarrow_pressed"]
+[connection signal="pressed" from="containmycenterbro/manthisvboxissocontainer/cowardswayout" to="." method="_on_cowardswayout_pressed"]
