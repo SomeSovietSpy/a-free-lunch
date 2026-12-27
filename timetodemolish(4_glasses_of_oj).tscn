@@ -10,10 +10,92 @@ grow_vertical = 2
 
 [node name="thatonestorewiththebigredball" type="Label" parent="." unique_id=724132308]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 60.0
+offset_bottom = 43.0
 
 [node name="timeleft(tilltheveryend)" type="Label" parent="." unique_id=1551053712]
 layout_mode = 0
+offset_left = 20.0
+offset_top = 50.0
+offset_right = 60.0
+offset_bottom = 73.0
+
+[node name="SCORREEEEEEEEEE" type="Label" parent="." unique_id=697283779]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 80.0
+offset_right = 60.0
+offset_bottom = 103.0
+
+[node name="keepwatchbuddyboy" type="Timer" parent="." unique_id=1108570906]
+wait_time = 30.0
+one_shot = true
+autostart = true
+
+[node name="crushthecan" type="ColorRect" parent="." unique_id=2090454931]
+layout_mode = 0
+offset_left = 930.0
+offset_top = 220.0
+offset_right = 1110.0
+offset_bottom = 520.0
+color = Color(0.21214701, 0.21837479, 0.22265625, 1)
+
+[node name="vroomvroom" type="Control" parent="." unique_id=299624930]
+anchors_preset = 0
 offset_right = 40.0
-offset_bottom = 23.0
+offset_bottom = 40.0
+
+[node name="redfish" type="ColorRect" parent="vroomvroom" unique_id=1933162139]
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 30.0
+color = Color(0.5996094, 0.0062461216, 0, 1)
+
+[node name="bluefish" type="ColorRect" parent="vroomvroom" unique_id=403867111]
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 30.0
+color = Color(0.03529412, 0, 0.654902, 1)
+
+[node name="greenfish" type="ColorRect" parent="vroomvroom" unique_id=1024403847]
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 30.0
+color = Color(0.2509687, 1, 0, 1)
+
+[node name="pinkfish" type="ColorRect" parent="vroomvroom" unique_id=26933889]
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 30.0
+color = Color(0.828125, 0.0786064, 0.6866471, 1)
+
+[node name="limefish" type="ColorRect" parent="vroomvroom" unique_id=1239541090]
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 30.0
+color = Color(0.6133374, 0.921875, 0.00067547616, 1)
+
+[node name="purplefish" type="ColorRect" parent="vroomvroom" unique_id=961400310]
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 30.0
+color = Color(0.5597042, 0, 0.8652344, 1)
+
+[node name="orangefish" type="ColorRect" parent="vroomvroom" unique_id=1217152198]
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 30.0
+color = Color(1, 0.58836585, 0.05418724, 1)
+
+[node name="blackfish" type="ColorRect" parent="vroomvroom" unique_id=909761156]
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 30.0
+color = Color(0.109375, 0.109375, 0.109375, 1)
+
+[node name="mag_neato" type="ColorRect" parent="." unique_id=1199769971]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
