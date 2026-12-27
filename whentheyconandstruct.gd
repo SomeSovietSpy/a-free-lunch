@@ -16,7 +16,7 @@ func next_load():
 		return
 	Whyjoboverfun.sorts_left -= 1
 	done = 0
-	$Timer.start(6 + Whyjoboverfun.sorts_left - 1)
+	$im_in_2_secs.start(6 + Whyjoboverfun.sorts_left - 1)
 	new_item()
 
 func new_item():

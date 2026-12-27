@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://bxgwu2x3dycx6"]
+
+[ext_resource type="FontFile" uid="uid://b8g3x3bnilk4g" path="res://augiepixel.ttf" id="1_e1x85"]
+
+[resource]
+default_font = ExtResource("1_e1x85")
+default_font_size = 48
