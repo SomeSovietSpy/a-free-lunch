@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dqire0r8hvy5l"]
+
+[ext_resource type="Script" uid="uid://chmjps6ufix5q" path="res://ewwstinkystuff.gd" id="1_jlmrk"]
+
+[node name="ColorRect" type="ColorRect" unique_id=1559768029]
+offset_right = 60.0
+offset_bottom = 60.0
+color = Color(0.28125, 0.19616188, 0.059985243, 1)
+script = ExtResource("1_jlmrk")
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]

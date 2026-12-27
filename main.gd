@@ -4,7 +4,7 @@ func _ready():
 	update_screen()
 
 func update_screen():
-	$VBoxContainer/sun.text = "Day" + str(Whyjoboverfun.day)
+	$VBoxContainer/sun.text = "Day " + str(Whyjoboverfun.day)
 	$VBoxContainer/pls.text = "Money: $" + str(Whyjoboverfun.cashcow) + "/ $" + str(Whyjoboverfun.returncost)
 	$VBoxContainer/monster.text = "Energy: " + str(Whyjoboverfun.monsterjuiced)
 
@@ -35,5 +35,5 @@ func _on_mimimimi_pressed():
 		$VBoxContainer/Message.text ="You got a goodnight's sleep, and some yummy food, but at what cost? $25."
 	else:
 		Whyjoboverfun.monsterjuiced = 50
-		$VBoxContainer/Message.text ="Well, you didnt have the money for a room, or food for that matter, so you slept outisde, and might have eaten a few cockroaches in your slumber."
+		$VBoxContainer/Message.text ="Well, you didnt have the money for a room, or food for that matter, so you slept outside, and might have eaten a few cockroaches in your slumber."
 	update_screen()

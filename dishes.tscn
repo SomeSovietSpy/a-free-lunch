@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://dgnjgg8rsjt1s"]
+
+[ext_resource type="Script" uid="uid://dicbbk25f5prp" path="res://cleamthemalr.gd" id="1_fehs5"]
+
+[node name="Dishes" type="Control" unique_id=659384536]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fehs5")
+
+[node name="mmmplasticplate" type="ColorRect" parent="." unique_id=972363142]
+layout_mode = 0
+offset_left = 376.0
+offset_top = 150.0
+offset_right = 776.0
+offset_bottom = 550.0
+
+[node name="gonnamakesureyougofast" type="Label" parent="." unique_id=1903670380]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 60.0
+offset_bottom = 43.0
+
+[node name="w_counter" type="Label" parent="." unique_id=528335808]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 60.0
+offset_right = 60.0
+offset_bottom = 83.0
+
+[node name="gottagofast" type="Timer" parent="." unique_id=542308897]
+wait_time = 25.0
+one_shot = true
+autostart = true
