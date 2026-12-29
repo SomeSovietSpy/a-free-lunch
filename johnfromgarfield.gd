@@ -20,6 +20,7 @@ func _on_exit(body):
 
 func _input(event):
 	if near and not Whyjoboverfun.themanwhospeaksinhands and not Whyjoboverfun.freespeech and event is InputEventKey and event.pressed and event.keycode == KEY_E:
+		$labelmeasuseless.visible = false
 		Whyjoboverfun.freespeech = true
 		DialogueManager.show_dialogue_balloon(TALK, "start")
 		await DialogueManager.dialogue_ended

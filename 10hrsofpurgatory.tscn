@@ -58,6 +58,7 @@ script = ExtResource("3_kwrn7")
 shape = SubResource("RectangleShape2D_8yenu")
 
 [node name="greenrectwithredpiece" type="ColorRect" parent="helpfulguy" unique_id=366855063]
+visible = false
 offset_left = -20.0
 offset_top = -40.0
 offset_right = 20.0
