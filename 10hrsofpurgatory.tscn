@@ -1,35 +1,59 @@
 [gd_scene format=3 uid="uid://7mk2ye1ubxm1"]
 
 [ext_resource type="Script" uid="uid://dfxl4hkekknps" path="res://kris.gd" id="1_lbset"]
+[ext_resource type="Script" uid="uid://b36ce045wciah" path="res://thoseguywhomakehusshusshussjokes.gd" id="1_sscl3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_t6skw"]
 size = Vector2(2000, 60)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8yenu"]
+size = Vector2(80, 80)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4f3h7"]
 size = Vector2(40, 80)
 
-[node name="weirdroute" type="Node2D" unique_id=465869165]
+[node name="ihopeoneofthemcrashes" type="Node2D" unique_id=465869165]
 
-[node name="staticshock" type="StaticBody2D" parent="." unique_id=861124018]
+[node name="tvstatuc" type="StaticBody2D" parent="." unique_id=861124018]
 position = Vector2(576, 600)
 
-[node name="incursion" type="CollisionShape2D" parent="staticshock" unique_id=342512656]
+[node name="crash" type="CollisionShape2D" parent="tvstatuc" unique_id=342512656]
 shape = SubResource("RectangleShape2D_t6skw")
 
-[node name="colormyrect" type="ColorRect" parent="staticshock" unique_id=1304587102]
+[node name="itssoinsufferabletryingtomakejokesforthis" type="ColorRect" parent="tvstatuc" unique_id=1304587102]
 offset_left = -1000.0
 offset_top = -30.0
 offset_right = 1000.0
 offset_bottom = 30.0
 
-[node name="kris" type="CharacterBody2D" parent="." unique_id=1364445995]
+[node name="crazycatlady" type="Area2D" parent="." unique_id=799056100]
+script = ExtResource("1_sscl3")
+
+[node name="bro" type="CollisionShape2D" parent="crazycatlady" unique_id=1922979610]
+shape = SubResource("RectangleShape2D_8yenu")
+
+[node name="brochacho" type="ColorRect" parent="crazycatlady" unique_id=1059763952]
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+offset_bottom = 40.0
+color = Color(0.54325986, 1, 0.3419273, 1)
+
+[node name="br-ohwaiticanmakejokesforthisone" type="Label" parent="crazycatlady" unique_id=1045607065]
+offset_left = -40.0
+offset_top = -80.0
+offset_right = 248.0
+offset_bottom = -33.0
+text = "Press E to talk"
+
+[node name="kris_slowed+reverb" type="CharacterBody2D" parent="." unique_id=1364445995]
 position = Vector2(200, 500)
 script = ExtResource("1_lbset")
 
-[node name="ihavenomorejokesforthisone" type="CollisionShape2D" parent="kris" unique_id=953341670]
+[node name="godisthisjokeblock" type="CollisionShape2D" parent="kris_slowed+reverb" unique_id=953341670]
 shape = SubResource("RectangleShape2D_4f3h7")
 
-[node name="sameforthis" type="ColorRect" parent="kris" unique_id=2075527856]
+[node name="manhelpme" type="ColorRect" parent="kris_slowed+reverb" unique_id=2075527856]
 offset_left = -20.0
 offset_top = -40.0
 offset_right = 20.0
