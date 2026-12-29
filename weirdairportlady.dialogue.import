@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://c2mj3pm60i6sj"
+path="res://.godot/imported/weirdairportlady.dialogue-7f189cd80bbb824e82d5461d3c56f3b9.tres"
+
+[deps]
+
+source_file="res://weirdairportlady.dialogue"
+dest_files=["res://.godot/imported/weirdairportlady.dialogue-7f189cd80bbb824e82d5461d3c56f3b9.tres"]
+
+[params]
+
+defaults=true

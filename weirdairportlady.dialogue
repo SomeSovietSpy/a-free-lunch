@@ -1,0 +1,4 @@
+~ start
+???: {{Whyjoboverfun.say("What is this hobo doing? Just staring at my suitcase, i guess")}}
+???: {{Whyjoboverfun.say("If he touches it, I'm calling security and ICE on him")}}
+=> END
