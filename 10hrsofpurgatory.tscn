@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dfxl4hkekknps" path="res://kris.gd" id="1_lbset"]
 [ext_resource type="Script" uid="uid://b36ce045wciah" path="res://thoseguywhomakehusshusshussjokes.gd" id="1_sscl3"]
 [ext_resource type="Resource" uid="uid://c2mj3pm60i6sj" path="res://weirdairportlady.dialogue" id="2_8yenu"]
+[ext_resource type="Script" uid="uid://scl2qy4vu0bk" path="res://thelabelfeelsbonita.gd" id="3_4ahyq"]
 [ext_resource type="Script" uid="uid://cfqpk7sksu5xq" path="res://johnfromgarfield.gd" id="3_kwrn7"]
 [ext_resource type="Script" uid="uid://c1w8f17fcc8dp" path="res://area51hacksnew2027.gd" id="4_cydij"]
 
@@ -53,6 +54,7 @@ offset_top = -80.0
 offset_right = 248.0
 offset_bottom = -33.0
 text = "Press E to talk"
+script = ExtResource("3_4ahyq")
 
 [node name="helpfulguy" type="Area2D" parent="." unique_id=540871819]
 position = Vector2(750, 530)
@@ -74,6 +76,7 @@ offset_top = -80.0
 offset_right = 248.0
 offset_bottom = -33.0
 text = "Press E to talk"
+script = ExtResource("3_4ahyq")
 
 [node name="thesepicsaregoingtomystatus" type="Camera2D" parent="." unique_id=1940425472]
 position = Vector2(576, 500)
@@ -101,6 +104,7 @@ offset_right = 443.0
 offset_bottom = -30.0
 theme_override_font_sizes/font_size = 32
 text = "Press E to Exit "
+script = ExtResource("3_4ahyq")
 
 [node name="kris_slowed+reverb" type="CharacterBody2D" parent="." unique_id=1364445995]
 position = Vector2(200, 500)
