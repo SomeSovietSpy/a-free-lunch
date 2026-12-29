@@ -4,12 +4,16 @@
 [ext_resource type="Script" uid="uid://b36ce045wciah" path="res://thoseguywhomakehusshusshussjokes.gd" id="1_sscl3"]
 [ext_resource type="Resource" uid="uid://c2mj3pm60i6sj" path="res://weirdairportlady.dialogue" id="2_8yenu"]
 [ext_resource type="Script" uid="uid://cfqpk7sksu5xq" path="res://johnfromgarfield.gd" id="3_kwrn7"]
+[ext_resource type="Script" uid="uid://c1w8f17fcc8dp" path="res://area51hacksnew2027.gd" id="4_cydij"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_t6skw"]
 size = Vector2(2000, 60)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8yenu"]
 size = Vector2(80, 80)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kwrn7"]
+size = Vector2(80, 120)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4f3h7"]
 size = Vector2(40, 80)
@@ -58,7 +62,6 @@ script = ExtResource("3_kwrn7")
 shape = SubResource("RectangleShape2D_8yenu")
 
 [node name="greenrectwithredpiece" type="ColorRect" parent="helpfulguy" unique_id=366855063]
-visible = false
 offset_left = -20.0
 offset_top = -40.0
 offset_right = 20.0
@@ -71,6 +74,30 @@ offset_top = -80.0
 offset_right = 248.0
 offset_bottom = -33.0
 text = "Press E to talk"
+
+[node name="thesepicsaregoingtomystatus" type="Camera2D" parent="." unique_id=1940425472]
+position = Vector2(576, 500)
+
+[node name="area51" type="Area2D" parent="." unique_id=984997555]
+position = Vector2(1050, 510)
+script = ExtResource("4_cydij")
+
+[node name="whydoihaveto" type="CollisionShape2D" parent="area51" unique_id=34061045]
+shape = SubResource("RectangleShape2D_kwrn7")
+
+[node name="keepusingthese2" type="ColorRect" parent="area51" unique_id=2015032962]
+offset_left = -40.0
+offset_top = -60.0
+offset_right = 40.0
+offset_bottom = 60.0
+color = Color(0.6613427, 0.9116157, 0.9433594, 1)
+
+[node name="anywayshahafunnilabelname" type="Label" parent="area51" unique_id=2052857488]
+offset_left = -200.0
+offset_top = -110.0
+offset_right = -160.0
+offset_bottom = -30.0
+text = "Press E to Exit ( hey that rhymes ) "
 
 [node name="kris_slowed+reverb" type="CharacterBody2D" parent="." unique_id=1364445995]
 position = Vector2(200, 500)
@@ -85,6 +112,3 @@ offset_top = -40.0
 offset_right = 20.0
 offset_bottom = 40.0
 color = Color(1, 0.14058948, 0.14805025, 1)
-
-[node name="thesepicsaregoingtomystatus" type="Camera2D" parent="." unique_id=1940425472]
-position = Vector2(576, 500)

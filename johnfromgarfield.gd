@@ -7,16 +7,19 @@ func _ready():
 	if Whyjoboverfun.themanwhospeaksinhands:
 		queue_free()
 		return
+	$labelmeasuseless.visible = false
 	body_entered.connect(_on_enter)
 	body_exited.connect(_on_exit)
 
 func _on_enter(body):
-	if body is CharacterBody2D:
+	if body is CharacterBody2D and not Whyjoboverfun.themanwhospeaksinhands:
 		near = true
+		$labelmeasuseless.visible = true
 
 func _on_exit(body):
 	if body is CharacterBody2D:
 		near = false
+		$labelmeasuseless.visible = false
 
 func _input(event):
 	if near and not Whyjoboverfun.themanwhospeaksinhands and not Whyjoboverfun.freespeech and event is InputEventKey and event.pressed and event.keycode == KEY_E:
