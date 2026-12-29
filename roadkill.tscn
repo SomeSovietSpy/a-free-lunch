@@ -37,4 +37,4 @@ offset_bottom = 40.0
 color = Color(1, 0.14058948, 0.14805025, 1)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=557900585]
-position = Vector2(576, 200)
+position = Vector2(576, 500)
