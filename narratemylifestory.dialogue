@@ -1,0 +1,12 @@
+~ locked_door
+Huh, you can't read a sign that's in a foreign language?
+Must be just me then.
+=> END
+
+~ too_tired
+There is no way across heaven or hell you can manage this bs right now. Go to sleep.
+=> END
+
+~ no_money
+Well, looks like someone's a jobless lazy bum.
+=> END

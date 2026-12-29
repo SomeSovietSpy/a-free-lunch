@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://c55qn73gavyad"
+path="res://.godot/imported/narratemylifestory.dialogue-d6f9c07d1beffc657f396e673bc1da75.tres"
+
+[deps]
+
+source_file="res://narratemylifestory.dialogue"
+dest_files=["res://.godot/imported/narratemylifestory.dialogue-d6f9c07d1beffc657f396e673bc1da75.tres"]
+
+[params]
+
+defaults=true

@@ -81,6 +81,8 @@ position = Vector2(576, 500)
 [node name="area51" type="Area2D" parent="." unique_id=984997555]
 position = Vector2(1050, 510)
 script = ExtResource("4_cydij")
+goes_to = "uid://wkcqvovpybdp"
+needs_man = true
 
 [node name="whydoihaveto" type="CollisionShape2D" parent="area51" unique_id=34061045]
 shape = SubResource("RectangleShape2D_kwrn7")
@@ -93,11 +95,12 @@ offset_bottom = 60.0
 color = Color(0.6613427, 0.9116157, 0.9433594, 1)
 
 [node name="anywayshahafunnilabelname" type="Label" parent="area51" unique_id=2052857488]
-offset_left = -200.0
+offset_left = -250.0
 offset_top = -110.0
-offset_right = -160.0
+offset_right = 443.0
 offset_bottom = -30.0
-text = "Press E to Exit ( hey that rhymes ) "
+theme_override_font_sizes/font_size = 32
+text = "Press E to Exit "
 
 [node name="kris_slowed+reverb" type="CharacterBody2D" parent="." unique_id=1364445995]
 position = Vector2(200, 500)

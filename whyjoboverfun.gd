@@ -19,3 +19,9 @@ func say(words):
 		else:
 			out += char(0x13000 + (c.unicode_at(0) * 7) % 1000)
 	return out
+
+func narrate(part):
+	freespeech = true
+	DialogueManager.show_dialogue_balloon(load("res://narratemylifestory.dialogue"), part)
+	await DialogueManager.dialogue_ended
+	freespeech = false

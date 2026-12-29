@@ -14,11 +14,6 @@ func show_label(yes):
 		if child is Label:
 			child.visible = yes
 
-func set_label(words):
-	for child in get_children():
-		if child is Label:
-			child.text = words
-
 func _on_enter(body):
 	if body is CharacterBody2D:
 		near = true
@@ -32,6 +27,7 @@ func _on_exit(body):
 func _input(event):
 	if near and not Whyjoboverfun.freespeech and event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_E:
 		if needs_man and not Whyjoboverfun.themanwhospeaksinhands:
-			set_label("Huh, you can't read a sign\nthats in a foreign language?\nmust be just me then.")
+			show_label(false)
+			Whyjoboverfun.narrate("locked_door")
 			return
-		get_tree().change_scene_to_file("res://roadkill.tscn")
+		get_tree().change_scene_to_file(goes_to)
