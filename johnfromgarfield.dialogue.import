@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://cynmo3a7o41df"
+path="res://.godot/imported/johnfromgarfield.dialogue-fad68e2959b7b41682d4ce35a4714ae3.tres"
+
+[deps]
+
+source_file="res://johnfromgarfield.dialogue"
+dest_files=["res://.godot/imported/johnfromgarfield.dialogue-fad68e2959b7b41682d4ce35a4714ae3.tres"]
+
+[params]
+
+defaults=true

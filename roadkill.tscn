@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://wkcqvovpybdp"]
 
-[ext_resource type="Script" uid="uid://dfxl4hkekknps" path="res://kris.gd" id="1_4f3h7"]
+[ext_resource type="Script" uid="uid://dfxl4hkekknps" path="res://kris.gd" id="1_2nanf"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_t6skw"]
 size = Vector2(2000, 60)
@@ -20,11 +20,11 @@ shape = SubResource("RectangleShape2D_t6skw")
 offset_left = -1000.0
 offset_top = -30.0
 offset_right = 1000.0
-offset_bottom = 30.0
+offset_bottom = 370.0
 
 [node name="kris" type="CharacterBody2D" parent="." unique_id=1364445995]
 position = Vector2(200, 500)
-script = ExtResource("1_4f3h7")
+script = ExtResource("1_2nanf")
 
 [node name="ihavenomorejokesforthisone" type="CollisionShape2D" parent="kris" unique_id=953341670]
 shape = SubResource("RectangleShape2D_4f3h7")
@@ -35,3 +35,6 @@ offset_top = -40.0
 offset_right = 20.0
 offset_bottom = 40.0
 color = Color(1, 0.14058948, 0.14805025, 1)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=557900585]
+position = Vector2(576, 200)
