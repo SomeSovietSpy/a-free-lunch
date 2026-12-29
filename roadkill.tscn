@@ -24,6 +24,7 @@ offset_bottom = 370.0
 color = Color(0.36132813, 0.36132813, 0.36132813, 1)
 
 [node name="kris" type="CharacterBody2D" parent="." unique_id=1364445995]
+z_index = 10
 position = Vector2(200, 500)
 script = ExtResource("1_2nanf")
 street_length = 4000
