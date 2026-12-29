@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://wkcqvovpybdp"]
 
+[ext_resource type="Script" uid="uid://dfxl4hkekknps" path="res://kris.gd" id="1_4f3h7"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_t6skw"]
 size = Vector2(2000, 60)
 
@@ -22,6 +24,7 @@ offset_bottom = 30.0
 
 [node name="kris" type="CharacterBody2D" parent="." unique_id=1364445995]
 position = Vector2(200, 500)
+script = ExtResource("1_4f3h7")
 
 [node name="ihavenomorejokesforthisone" type="CollisionShape2D" parent="kris" unique_id=953341670]
 shape = SubResource("RectangleShape2D_4f3h7")
@@ -31,3 +34,4 @@ offset_left = -20.0
 offset_top = -40.0
 offset_right = 20.0
 offset_bottom = 40.0
+color = Color(1, 0.14058948, 0.14805025, 1)
