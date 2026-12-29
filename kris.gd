@@ -2,6 +2,7 @@ extends CharacterBody2D
 
 const SPEED = 300.0
 const JUMP = -400.0
+@export var street_length = 1152
 
 func _physics_process(delta):
 	if not is_on_floor():
@@ -24,3 +25,4 @@ func _physics_process(delta):
 
 	velocity.x = direction * SPEED
 	move_and_slide()
+	position.x = clamp(position.x, 20, street_length - 20)
