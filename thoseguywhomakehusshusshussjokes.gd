@@ -10,11 +10,11 @@ func _ready():
 #haha i just realized that func sounds like... phonk!
 
 func _on_enter(body):
-	if body.name == "kris":
+	if body is CharacterBody2D:
 		near = true
 
 func _on_exit(body):
-	if body.name == "kris":
+	if body is CharacterBody2D:
 		near = false
 
 func _input(event):
@@ -22,5 +22,5 @@ func _input(event):
 		Whyjoboverfun.freespeech = true
 		DialogueManager.show_dialogue_balloon(talk, "start")
 		await DialogueManager.dialogue_ended
-		
+		Whyjoboverfun.freespeech = false
 		
