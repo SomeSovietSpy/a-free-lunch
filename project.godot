@@ -20,6 +20,10 @@ config/icon="res://icon.svg"
 Whyjoboverfun="*uid://5b18x7ld75n2"
 DialogueManager="*res://addons/dialogue_manager/dialogue_manager.gd"
 
+[dialogue_manager]
+
+runtime/balloon_path="res:///balloon.tscn"
+
 [display]
 
 window/stretch/mode="canvas_items"
