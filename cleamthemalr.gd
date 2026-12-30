@@ -7,7 +7,7 @@ var gunk_survived = 0
 func finish():
 	$gottagofast.stop()
 	Whyjoboverfun.cashcow += plates * 9
-	get_tree().change_scene_to_file("res://main_course.tscn")
+	get_tree().change_scene_to_file("res://jobapplicationjumpscare.tscn")
 
 func new_plate():
 	gunk_survived = 4

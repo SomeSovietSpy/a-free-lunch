@@ -1,5 +1,13 @@
 ~ start
-if Whyjoboverfun.job_level == 0
+if Whyjoboverfun.job_level == 0 and Whyjoboverfun.refused_boss
+	Boss: Oh, look who's crawling back. Want a job? $30 now, yes or no?
+	- Pay $30 for the permit [if Whyjoboverfun.cashcow >= 30 /]
+		$> Whyjoboverfun.cashcow -= 30
+		$> Whyjoboverfun.job_level = 1
+		Boss: Finally. Get to work.
+	- I'll take my time
+		Boss: Unbelievable.
+elif Whyjoboverfun.job_level == 0
 	Boss: Hmmm?
 	Boss: Hey, are you new here?
 	Boss: Well, seems like you know me already.
@@ -38,6 +46,7 @@ if Whyjoboverfun.job_level == 0
 	- Ehh, I'll wait it out
 		Boss: God, you're stupid aren't ya?
 		Boss: Well, I still have some sympathy left in me, so come back when you're ready.
+		$> Whyjoboverfun.refused_boss = true
 elif Whyjoboverfun.job_level == 1
 	Boss: Well, looks like someone's sick of cleaning up gunk.
 	Boss: The next job I have is more advanced,

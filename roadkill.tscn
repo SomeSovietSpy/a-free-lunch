@@ -5,6 +5,7 @@
 [ext_resource type="Resource" uid="uid://bgkhhw6agc5hy" path="res://bribery.dialogue" id="3_jj6sr"]
 [ext_resource type="Script" uid="uid://scl2qy4vu0bk" path="res://thelabelfeelsbonita.gd" id="4_gdh8j"]
 [ext_resource type="Script" uid="uid://c1w8f17fcc8dp" path="res://area51hacksnew2027.gd" id="5_jj6sr"]
+[ext_resource type="Script" uid="uid://bfsbiu0ylky8i" path="res://pooplabel.gd" id="6_gdh8j"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_t6skw"]
 size = Vector2(4400, 60)
@@ -160,3 +161,15 @@ offset_bottom = -30.0
 theme_override_font_sizes/font_size = 32
 text = "Press E to go to work"
 script = ExtResource("4_gdh8j")
+
+[node name="thebathroomwallismycanvas" type="CanvasLayer" parent="." unique_id=643516387]
+
+[node name="andmypoopismypaint" type="Label" parent="thebathroomwallismycanvas" unique_id=1630664287]
+modulate = Color(1, 1, 1, 0.5882353)
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 60.0
+offset_bottom = 100.0
+theme_override_colors/font_color = Color(0.0859375, 0.0859375, 0.0859375, 1)
+theme_override_font_sizes/font_size = 32
+script = ExtResource("6_gdh8j")

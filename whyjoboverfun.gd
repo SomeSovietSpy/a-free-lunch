@@ -8,6 +8,7 @@ var job_level = 0
 var sorts_left = 10
 var themanwhospeaksinhands = false
 var freespeech = false
+var refused_boss = false
 
 func say(words):
 	if themanwhospeaksinhands:
