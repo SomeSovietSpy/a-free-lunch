@@ -1,5 +1,16 @@
 extends Control
 
+const CAR_NAMES = {
+	"redfish": "The Red Car",
+	"bluefish": "The Blue Car",
+	"greenfish": "The Green Car",
+	"pinkfish": "The Pink Car",
+	"limefish": "The Lime Car",
+	"purplefish": "The Purple Car",
+	"orangefish": "The Orange Car",
+	"blackfish": "The Black Car",
+}
+
 var target_me
 var held = null
 var crushed = 0
@@ -21,7 +32,7 @@ func pick_target():
 		time_up()
 		return
 	target_me = vroom_vrooms.pick_random()
-	$thatonestorewiththebigredball.text = "CRUSH: " + target_me.name
+	$thatonestorewiththebigredball.text = "CRUSH: " + CAR_NAMES[str(target_me.name)]
 
 func finish(pay):
 	$keepwatchbuddyboy.stop()
@@ -61,4 +72,4 @@ func crush(car):
 			pick_target()
 	else:
 		Whyjoboverfun.cashcow = max(0, Whyjoboverfun.cashcow - 15)
-		$thatonestorewiththebigredball.text = "You demolished the WRONG CAR! Say goodbye to $15! Crush: " + target_me.name
+		$thatonestorewiththebigredball.text = "You demolished the WRONG CAR! Say goodbye to $15! Crush: " + CAR_NAMES[str(target_me.name)]
