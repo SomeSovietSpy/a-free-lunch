@@ -9,6 +9,7 @@ var sorts_left = 10
 var themanwhospeaksinhands = false
 var freespeech = false
 var refused_boss = false
+var street_x = 200
 
 func say(words):
 	if themanwhospeaksinhands:

@@ -4,6 +4,10 @@ const SPEED = 300.0
 const JUMP = -400.0
 @export var street_length = 1152
 
+func _ready():
+	if street_length == 4000:
+		position.x = Whyjoboverfun.street_x
+		$lightscameraaction.reset_smoothing()
 func _physics_process(delta):
 	if not is_on_floor():
 		velocity += get_gravity() * delta

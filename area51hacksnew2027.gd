@@ -35,4 +35,6 @@ func _input(event):
 			show_label(false)
 			Whyjoboverfun.narrate("jobless_bum")
 			return
+		if needs_boss:
+			Whyjoboverfun.street_x = position.x
 		get_tree().change_scene_to_file(goes_to)

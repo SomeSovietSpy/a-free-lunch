@@ -50,7 +50,7 @@ offset_right = 20.0
 offset_bottom = 40.0
 color = Color(1, 0.14058948, 0.14805025, 1)
 
-[node name="Camera2D" type="Camera2D" parent="kris" unique_id=557900585]
+[node name="lightscameraaction" type="Camera2D" parent="kris" unique_id=557900585]
 limit_left = 0
 limit_top = 176
 limit_right = 4000

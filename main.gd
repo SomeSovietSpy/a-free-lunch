@@ -16,6 +16,7 @@ func thisistheendgame(words):
 	$VBoxContainer/mimimimi.disabled = true
 
 func _on_jobjobjob_pressed() -> void:
+	Whyjoboverfun.street_x = 1675
 	get_tree().change_scene_to_file("res://roadkill.tscn")
 
 func _on_mimimimi_pressed():
