@@ -1,0 +1,58 @@
+~ start
+if Whyjoboverfun.job_level == 0
+	Boss: Hmmm?
+	Boss: Hey, are you new here?
+	Boss: Well, seems like you know me already.
+	Boss: What's that?
+	Boss: So you knew the old man...
+	Boss: He was a good friend of mine yes...
+	Boss: A skilled worker is what he was.
+	Boss: I'm happy that he got out of here.
+	Boss: It seems like you're in the same position as he was...
+	Boss: That's rough, it took him quite some time..
+	Boss: But since you knew him..
+	Boss: I'm gonna give you a headstart.
+	Boss: See, I own this apartment and 3 other sites.
+	Boss: What I'm saying is that I will grant you a chance to work at the entry level position.
+	Boss: From there, you can work your way up, and you can also sleep here,
+	Boss: But not for free.
+	Boss: Everything comes at a cost, but lucky for you..
+	Boss: I "fix" those costs.
+	Boss: It'll cost you $30 for all the approvals,
+	Boss: Which would be all the documents you require...
+	Boss: It would normally take you years to get that...
+	Boss: But nothing $30 can't fix.
+	Boss: After that, you can sleep here everynight,
+	Boss: For $25 a night, of course.
+	Boss: What? You think everything's free here?
+	Boss: Well, lemme tell you one thing.
+	Boss: Anywhere you go, at any time, remember,
+	Boss: There is no such thing as a free lunch.
+	Boss: Anyways I have to go for my beauty sleep now.
+	Boss: What? You think this is natural?
+	Boss: So, decide quick, do you want the job or not?
+	- Pay $30 for the permit [if Whyjoboverfun.cashcow >= 30 /]
+		 $> Whyjoboverfun.cashcow -= 30
+		 $> Whyjoboverfun.job_level = 1
+		Boss: Thanks for the money, now get to work already. Your shift starts now.
+	- Ehh, I'll wait it out
+		Boss: God, you're stupid aren't ya?
+		Boss: Well, I still have some sympathy left in me, so come back when you're ready.
+elif Whyjoboverfun.job_level == 1
+	Boss: Well, looks like someone's sick of cleaning up gunk.
+	Boss: The next job I have is more advanced,
+	Boss: I mean, just about anything is better than washing dishes...
+	Boss: But you get the point.
+	Boss: Anyways, permit is $60.
+	- Pay the 60 bucks [if Whyjoboverfun.cashcow >= 60 /]
+		$> Whyjoboverfun.cashcow -= 60
+		$> Whyjoboverfun.job_level = 2
+		Boss: Great, for you and me, but one thing, if you slip up
+		Boss: It's coming from your pocket
+		Boss: Don't worry, health insurance is pretty cheap here.
+		Boss: What does that mean? I don't know, go find out, your shift is now, after all.
+	- I'll skip it.
+		Boss: So either, you're broke, you wanna waste my time, or you wanna wash more dishes.
+		Boss: You know, I think there's a lake here if you walk far enough.
+		Boss: Do us both a favor and go drown yourself.
+=> END

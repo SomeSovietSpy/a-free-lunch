@@ -1,12 +1,18 @@
 [gd_scene format=3 uid="uid://wkcqvovpybdp"]
 
 [ext_resource type="Script" uid="uid://dfxl4hkekknps" path="res://kris.gd" id="1_2nanf"]
+[ext_resource type="Script" uid="uid://b36ce045wciah" path="res://thoseguywhomakehusshusshussjokes.gd" id="2_uq3n6"]
+[ext_resource type="Resource" uid="uid://bgkhhw6agc5hy" path="res://bribery.dialogue" id="3_jj6sr"]
+[ext_resource type="Script" uid="uid://scl2qy4vu0bk" path="res://thelabelfeelsbonita.gd" id="4_gdh8j"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_t6skw"]
 size = Vector2(4400, 60)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4f3h7"]
 size = Vector2(40, 80)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gk83e"]
+size = Vector2(80, 80)
 
 [node name="weirdroute" type="Node2D" unique_id=465869165]
 
@@ -77,3 +83,26 @@ offset_left = 3100.0
 offset_top = 270.0
 offset_right = 3500.0
 offset_bottom = 570.0
+
+[node name="bossbaby" type="Area2D" parent="." unique_id=258931334]
+position = Vector2(1200, 530)
+script = ExtResource("2_uq3n6")
+talk = ExtResource("3_jj6sr")
+
+[node name="plsstopmakingmedothis" type="CollisionShape2D" parent="bossbaby" unique_id=1843317106]
+shape = SubResource("RectangleShape2D_gk83e")
+
+[node name="plsibegyougodotgods" type="ColorRect" parent="bossbaby" unique_id=1861730964]
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+offset_bottom = 40.0
+color = Color(0.39648438, 0, 0.039990216, 1)
+
+[node name="huhgodisingodot" type="Label" parent="bossbaby" unique_id=1466645730]
+offset_left = -40.0
+offset_top = -80.0
+offset_right = 248.0
+offset_bottom = -33.0
+text = "Press E to talk"
+script = ExtResource("4_gdh8j")
