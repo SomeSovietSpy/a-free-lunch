@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://b36ce045wciah" path="res://thoseguywhomakehusshusshussjokes.gd" id="2_uq3n6"]
 [ext_resource type="Resource" uid="uid://bgkhhw6agc5hy" path="res://bribery.dialogue" id="3_jj6sr"]
 [ext_resource type="Script" uid="uid://scl2qy4vu0bk" path="res://thelabelfeelsbonita.gd" id="4_gdh8j"]
+[ext_resource type="Script" uid="uid://c1w8f17fcc8dp" path="res://area51hacksnew2027.gd" id="5_jj6sr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_t6skw"]
 size = Vector2(4400, 60)
@@ -13,6 +14,9 @@ size = Vector2(40, 80)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gk83e"]
 size = Vector2(80, 80)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gdh8j"]
+size = Vector2(80, 120)
 
 [node name="weirdroute" type="Node2D" unique_id=465869165]
 
@@ -105,4 +109,54 @@ offset_top = -80.0
 offset_right = 248.0
 offset_bottom = -33.0
 text = "Press E to talk"
+script = ExtResource("4_gdh8j")
+
+[node name="theareaofatriangleishalfintobaseintoheight" type="Area2D" parent="." unique_id=1946842343]
+position = Vector2(1675, 510)
+script = ExtResource("5_jj6sr")
+goes_to = "uid://ryhh6ft4rdve"
+needs_boss = true
+
+[node name="thiscubepissesmeoff" type="CollisionShape2D" parent="theareaofatriangleishalfintobaseintoheight" unique_id=1568437871]
+shape = SubResource("RectangleShape2D_gdh8j")
+
+[node name="sameforthis" type="ColorRect" parent="theareaofatriangleishalfintobaseintoheight" unique_id=1186064594]
+offset_left = -40.0
+offset_top = -60.0
+offset_right = 40.0
+offset_bottom = 60.0
+color = Color(0.6613427, 0.9116157, 0.9433594, 1)
+
+[node name="imsureyouknowwhy" type="Label" parent="theareaofatriangleishalfintobaseintoheight" unique_id=987598703]
+offset_left = -250.0
+offset_top = -110.0
+offset_right = 443.0
+offset_bottom = -30.0
+theme_override_font_sizes/font_size = 32
+text = "Press E to Enter"
+script = ExtResource("4_gdh8j")
+
+[node name="doordoorfruit" type="Area2D" parent="." unique_id=375551525]
+position = Vector2(2425, 510)
+script = ExtResource("5_jj6sr")
+goes_to = "uid://dftlpwb1bkt3l"
+needs_boss = true
+
+[node name="ihopeyouguysreadthis" type="CollisionShape2D" parent="doordoorfruit" unique_id=353105252]
+shape = SubResource("RectangleShape2D_gdh8j")
+
+[node name="cuzotherwise" type="ColorRect" parent="doordoorfruit" unique_id=1911559302]
+offset_left = -40.0
+offset_top = -60.0
+offset_right = 40.0
+offset_bottom = 60.0
+color = Color(0.6613427, 0.9116157, 0.9433594, 1)
+
+[node name="thepunswouldbefornothing" type="Label" parent="doordoorfruit" unique_id=1816098946]
+offset_left = -250.0
+offset_top = -110.0
+offset_right = 443.0
+offset_bottom = -30.0
+theme_override_font_sizes/font_size = 32
+text = "Press E to go to work"
 script = ExtResource("4_gdh8j")

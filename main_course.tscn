@@ -28,13 +28,13 @@ layout_mode = 2
 [node name="Message" type="Label" parent="VBoxContainer" unique_id=1026214296]
 layout_mode = 2
 
-[node name="jobjobjob" type="Button" parent="VBoxContainer" unique_id=1185748729]
+[node name="nolongerjobjobjob" type="Button" parent="VBoxContainer" unique_id=1185748729]
 layout_mode = 2
-text = "Work"
+text = "Go back outside"
 
 [node name="mimimimi" type="Button" parent="VBoxContainer" unique_id=1706306452]
 layout_mode = 2
-text = "Sleep"
+text = "Go to sleep"
 
-[connection signal="pressed" from="VBoxContainer/jobjobjob" to="." method="_on_jobjobjob_pressed"]
+[connection signal="pressed" from="VBoxContainer/nolongerjobjobjob" to="." method="_on_jobjobjob_pressed"]
 [connection signal="pressed" from="VBoxContainer/mimimimi" to="." method="_on_mimimimi_pressed"]

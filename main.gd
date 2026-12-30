@@ -12,11 +12,11 @@ func update_screen():
 
 func thisistheendgame(words):
 	$VBoxContainer/Message.text = words
-	$VBoxContainer/jobjobjob.disabled = true
+	$VBoxContainer/nolongerjobjobjob.disabled = true
 	$VBoxContainer/mimimimi.disabled = true
 
 func _on_jobjobjob_pressed() -> void:
-	get_tree().change_scene_to_file("res://jobapplicationjumpscare.tscn")
+	get_tree().change_scene_to_file("res://roadkill.tscn")
 
 func _on_mimimimi_pressed():
 	if Whyjoboverfun.day == Whyjoboverfun.deadline:

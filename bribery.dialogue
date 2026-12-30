@@ -54,5 +54,31 @@ elif Whyjoboverfun.job_level == 1
 	- I'll skip it.
 		Boss: So either, you're broke, you wanna waste my time, or you wanna wash more dishes.
 		Boss: You know, I think there's a lake here if you walk far enough.
-		Boss: Do us both a favor and go drown yourself.
+		Boss: Get a boat and sail away from here, it's a favour for both of us.
+elif Whyjoboverfun.job_level == 2
+	Boss: Someone's hungry for a promotion.
+	Boss: Well, you've finally reached the top mark, this is the highest paying job I can give you.
+	Boss: As you should know by now, there's a price for it.
+	Boss: I honestly don't know why it's higher.
+	Boss: Oh right,
+	Boss: It's because I set the prices here.
+	Boss: Anyways, $120 is your price.
+	- Pay the 120 bucks [if Whyjoboverfun.cashcow >= 120 /]
+		$> Whyjoboverfun.cashcow -= 120
+		$> Whyjoboverfun.job_level = 3
+		Boss: You know, you really do take after my friend,
+		Boss: You're really talented and extremely hard-working.
+		Boss: Which is why I'm setting a limit on how much you can work.
+		Boss: Yeah, you heard me right.
+		Boss: If you keep working like this, all my other guys will have nothing to do,
+		Boss: and I don't want to pay them just to sit around.
+		Boss: So you do your work and that's it, capische?
+		Boss: No, I'm not Italian, why'd you ask?
+	- Not this time.
+		Boss: Just when, I had my hopes up, just when that happened,
+		Boss: you decide to do this stuff and ruin it for me.
+		Boss: You're nothing but a coward.
+		Boss: Yeah, I don't swear, why'd you ask?
+else
+	Boss: I've got no more jobs. Go away.
 => END

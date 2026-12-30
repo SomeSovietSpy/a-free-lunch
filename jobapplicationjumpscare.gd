@@ -25,4 +25,4 @@ func _on_mmmyummyfloatingwheelbarrow_pressed() -> void:
 # (fixed on 27/12/26 ) fix the coming soon part and build the damn minigames
 #looking back as im rebuilding lmao
 func _on_cowardswayout_pressed() -> void:
-	get_tree().change_scene_to_file("res://main_course.tscn")
+	get_tree().change_scene_to_file("res://roadkill.tscn")

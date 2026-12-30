@@ -2,6 +2,7 @@ extends Area2D
 
 @export_file("*.tscn") var goes_to
 @export var needs_man = false
+@export var needs_boss = false
 var near = false
 
 func _ready():
@@ -29,5 +30,9 @@ func _input(event):
 		if needs_man and not Whyjoboverfun.themanwhospeaksinhands:
 			show_label(false)
 			Whyjoboverfun.narrate("locked_door")
+			return
+		if needs_boss and Whyjoboverfun.job_level < 1:
+			show_label(false)
+			Whyjoboverfun.narrate("jobless_bum")
 			return
 		get_tree().change_scene_to_file(goes_to)
