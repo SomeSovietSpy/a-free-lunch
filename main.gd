@@ -4,8 +4,8 @@ var game_over_boohoo = false
 
 func _ready():
 	update_screen()
-	$imjustrealizingiforgottonamethisone.text = Whyjoboverfun.newnewsreadallaboutit
-	Whyjoboverfun.newnewsreadallaboutit = ""
+	$imjustrealizingiforgottonamethisone.text = Whyjoboverfun.newsnewsreadallaboutit
+	Whyjoboverfun.newsnewsreadallaboutit = ""
 	if Whyjoboverfun.cashcow >= Whyjoboverfun.returncost:
 		thisistheendgame("You're going back home!!!!")
 

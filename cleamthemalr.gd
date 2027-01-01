@@ -16,7 +16,7 @@ func finish():
 		words = "Huh, you did some, but looks like some customers are gonna be eating off filth. Ehh, what are they gonna do anyways? Complain?"
 	else:
 		words = "Well, at least now we know nobody's going to try and sue us."
-	Whyjoboverfun.newnewsreadallaboutit = words + " ( +$" + str(plates * 9) + ")"
+	Whyjoboverfun.newsnewsreadallaboutit = words + " ( +$" + str(plates * 9) + ")"
 	get_tree().change_scene_to_file("res://main_course.tscn")
 
 func new_plate():

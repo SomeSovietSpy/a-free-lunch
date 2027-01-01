@@ -10,7 +10,7 @@ var themanwhospeaksinhands = false
 var freespeech = false
 var refused_boss = false
 var street_x = 200
-var newnewsreadallaboutit = ""
+var newsnewsreadallaboutit = ""
 
 func say(words):
 	if themanwhospeaksinhands:
@@ -38,4 +38,4 @@ func phoenix():
 	themanwhospeaksinhands = false
 	refused_boss = false
 	street_x = 200
-	newnewsreadallaboutit = ""
+	newsnewsreadallaboutit = ""
