@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://wkcqvovpybdp"]
 
 [ext_resource type="Script" uid="uid://dfxl4hkekknps" path="res://kris.gd" id="1_2nanf"]
+[ext_resource type="Texture2D" uid="uid://b67dacpvkuo4q" path="res://player_idle.png" id="2_3hbp5"]
 [ext_resource type="Script" uid="uid://b36ce045wciah" path="res://thoseguywhomakehusshusshussjokes.gd" id="2_uq3n6"]
 [ext_resource type="Resource" uid="uid://bgkhhw6agc5hy" path="res://bribery.dialogue" id="3_jj6sr"]
 [ext_resource type="Script" uid="uid://scl2qy4vu0bk" path="res://thelabelfeelsbonita.gd" id="4_gdh8j"]
@@ -26,6 +27,42 @@ height = 512
 fill = 1
 fill_from = Vector2(0.5, 0.5)
 fill_to = Vector2(1, 0.5063694)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aopav"]
+atlas = ExtResource("2_3hbp5")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uhmau"]
+atlas = ExtResource("2_3hbp5")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_86648"]
+atlas = ExtResource("2_3hbp5")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r222c"]
+atlas = ExtResource("2_3hbp5")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_j207t"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aopav")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uhmau")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_86648")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r222c")
+}],
+"loop": 1,
+"name": &"idleofman ( only geography nerds know )",
+"speed": 4.0
+}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gk83e"]
 size = Vector2(80, 80)
@@ -74,6 +111,11 @@ position_smoothing_enabled = true
 [node name="pointatmylighttilli2d" type="PointLight2D" parent="kris" unique_id=901957427]
 color = Color(0.8117647, 0.8784314, 1, 1)
 texture = SubResource("GradientTexture2D_afvd3")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="kris" unique_id=2071043907]
+sprite_frames = SubResource("SpriteFrames_j207t")
+animation = &"idleofman ( only geography nerds know )"
+autoplay = "idleofman ( only geography nerds know )"
 
 [node name="building1legoset" type="ColorRect" parent="." unique_id=1699429914]
 offset_left = 300.0
