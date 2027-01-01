@@ -89,5 +89,5 @@ elif Whyjoboverfun.job_level == 2
 		Boss: You're nothing but a coward.
 		Boss: Yeah, I don't swear, why'd you ask?
 else
-	Boss: I've got no more jobs. Go away.
+	Boss: I've got no more jobs for you. Go away, you greedy pig.
 => END

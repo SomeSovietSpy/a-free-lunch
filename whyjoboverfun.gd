@@ -10,6 +10,7 @@ var themanwhospeaksinhands = false
 var freespeech = false
 var refused_boss = false
 var street_x = 200
+var newnewsreadallaboutit = ""
 
 func say(words):
 	if themanwhospeaksinhands:
@@ -27,3 +28,14 @@ func narrate(part):
 	DialogueManager.show_dialogue_balloon(load("res://narratemylifestory.dialogue"), part)
 	await DialogueManager.dialogue_ended
 	freespeech = false
+
+func phoenix():
+	day = 1
+	cashcow = 0
+	monsterjuiced = 100
+	job_level= 0
+	sorts_left = 10
+	themanwhospeaksinhands = false
+	refused_boss = false
+	street_x = 200
+	newnewsreadallaboutit = ""
