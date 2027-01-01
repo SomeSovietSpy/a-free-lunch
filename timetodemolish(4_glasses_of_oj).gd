@@ -39,12 +39,19 @@ func finish(pay):
 	$keepwatchbuddyboy.stop()
 	Whyjoboverfun.cashcow += pay
 	var words = ""
-	if crushed == 0 and oopsiessillyme == 0:
-		words = "Wow, you missed everything, are you wearing a blindfold or what?"
-	elif crushed <= 2 and oopsiessillyme == 0:
-		words = "I mean, it's alright."
-	elif crushed == 3 and oopsiessillyme == 0:
-		words = "Crushed all 3, they're flat as pancakes."
+	if oopsiessillyme >= 3:
+		words = "So all the cars you crushed were the wrong ones? Are you here just to smash or what?"
+	elif oopsiessillyme == 2:
+		words = "Well, two guys just lost their last 5 years of hard work."
+	elif oopsiessillyme == 1:
+		words = "One of those was my mother's, I think."
+	elif crushed == 0:
+		words = "You crushed absolutely nothing, but at least that means you didn't pick any wrong ones."
+	elif crushed <= 2:
+		words = "Ehh, crushed a couple. Still missed some."
+	else:
+		words = "What? You want appreciation for doing your own job?"
+	Whyjoboverfun.newsnewsreadallaboutit = words + " ( +$" + str(pay) + ")"
 	get_tree().change_scene_to_file("res://main_course.tscn")
 
 func _process(_delta):
