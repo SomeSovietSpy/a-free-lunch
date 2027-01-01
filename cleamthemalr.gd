@@ -7,7 +7,17 @@ var gunk_survived = 0
 func finish():
 	$gottagofast.stop()
 	Whyjoboverfun.cashcow += plates * 9
-	get_tree().change_scene_to_file("res://jobapplicationjumpscare.tscn")
+	var words = ""
+	if plates == 0:
+		words = "Oh my god, you didn't even clean a single one. Were you AFK or what?"
+	elif plates <= 2:
+		words = "You managed to do like two at best. Impressive if you were playing with one toe, bonkers for anything else."
+	elif plates <= 4:
+		words = "Huh, you did some, but looks like some customers are gonna be eating off filth. Ehh, what are they gonna do anyways? Complain?"
+	else:
+		words = "Well, atleast now we know nobody going to try and sue us."
+	Whyjoboverfun.newnewsreadallaboutit = words + " ( +$" + str(plates * 9) + ")"
+	get_tree().change_scene_to_file("res://main_course.tscn")
 
 func new_plate():
 	gunk_survived = 4
