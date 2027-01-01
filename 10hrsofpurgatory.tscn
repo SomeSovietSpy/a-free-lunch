@@ -45,6 +45,7 @@ offset_left = -1000.0
 offset_top = -30.0
 offset_right = 1000.0
 offset_bottom = 370.0
+color = Color(0.18039216, 0.21176471, 0.32941177, 1)
 
 [node name="crazycatlady" type="Area2D" parent="." unique_id=799056100]
 position = Vector2(330, 530)
