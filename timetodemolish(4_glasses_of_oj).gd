@@ -14,6 +14,7 @@ const CAR_NAMES = {
 var target_me
 var held = null
 var crushed = 0
+var oopsiessillyme = 0
 
 func _ready():
 	var vroom_vrooms = $vroomvroom.get_children()
@@ -37,6 +38,13 @@ func pick_target():
 func finish(pay):
 	$keepwatchbuddyboy.stop()
 	Whyjoboverfun.cashcow += pay
+	var words = ""
+	if crushed == 0 and oopsiessillyme == 0:
+		words = "Wow, you missed everything, are you wearing a blindfold or what?"
+	elif crushed <= 2 and oopsiessillyme == 0:
+		words = "I mean, it's alright."
+	elif crushed == 3 and oopsiessillyme == 0:
+		words = "Crushed all 3, they're flat as pancakes."
 	get_tree().change_scene_to_file("res://main_course.tscn")
 
 func _process(_delta):
@@ -73,3 +81,4 @@ func crush(car):
 	else:
 		Whyjoboverfun.cashcow = max(0, Whyjoboverfun.cashcow - 15)
 		$thatonestorewiththebigredball.text = "You demolished the WRONG CAR! Say goodbye to $15! Crush: " + CAR_NAMES[str(target_me.name)]
+		oopsiessillyme += 1

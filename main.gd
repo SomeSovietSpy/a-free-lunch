@@ -30,7 +30,7 @@ func _on_jobjobjob_pressed() -> void:
 
 func _on_mimimimi_pressed():
 	if Whyjoboverfun.day == Whyjoboverfun.deadline:
-		thisistheendgame("ran out of time, enjoy your new life here! \n(if you survive)")
+		thisistheendgame("ran out of time, enjoy your new life here!\n(if you survive)")
 		return
 	Whyjoboverfun.day += 1
 	Whyjoboverfun.sorts_left = 10
