@@ -3,8 +3,13 @@ extends CharacterBody2D
 const SPEED = 300.0
 const JUMP = -400.0
 @export var street_length = 1152
+var sprite
 
 func _ready():
+	for child in get_children():
+		if child is AnimatedSprite2D:
+			sprite = child
+	
 	if street_length == 4000:
 		position.x = Whyjoboverfun.street_x
 		$lightscameraaction.reset_smoothing()
@@ -27,6 +32,8 @@ func _physics_process(delta):
 	if Input.is_key_pressed(KEY_D) or Input.is_key_pressed(KEY_RIGHT):
 		direction += 1
 
+	if direction !=0:
+		sprite.flip_h = direction < 0
 	velocity.x = direction * SPEED
 	move_and_slide()
 	position.x = clamp(position.x, 20, street_length - 20)

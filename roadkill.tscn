@@ -113,7 +113,7 @@ position_smoothing_enabled = true
 color = Color(0.8117647, 0.8784314, 1, 1)
 texture = SubResource("GradientTexture2D_afvd3")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="kris" unique_id=2071043907]
+[node name="thisspritedobeanimatedtho" type="AnimatedSprite2D" parent="kris" unique_id=2071043907]
 position = Vector2(0, -8)
 scale = Vector2(1.5, 1.5)
 sprite_frames = SubResource("SpriteFrames_j207t")
