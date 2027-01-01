@@ -130,7 +130,7 @@ offset_bottom = -33.0
 text = "Press E to talk"
 script = ExtResource("4_gdh8j")
 
-[node name="pointatmylighttilli2d" type="PointLight2D" parent="bossbaby" unique_id=1588258731]
+[node name="mmmyummylight" type="PointLight2D" parent="bossbaby" unique_id=1588258731]
 color = Color(1, 0.7019608, 0.36078432, 1)
 texture = SubResource("GradientTexture2D_afvd3")
 
@@ -159,6 +159,10 @@ theme_override_font_sizes/font_size = 32
 text = "Press E to Enter"
 script = ExtResource("4_gdh8j")
 
+[node name="ihaveanidea" type="PointLight2D" parent="theareaofatriangleishalfintobaseintoheight" unique_id=2017051489]
+color = Color(0.8117647, 0.8784314, 1, 1)
+texture = SubResource("GradientTexture2D_afvd3")
+
 [node name="doordoorfruit" type="Area2D" parent="." unique_id=375551525]
 position = Vector2(2425, 510)
 script = ExtResource("5_jj6sr")
@@ -184,6 +188,10 @@ theme_override_font_sizes/font_size = 32
 text = "Press E to go to work"
 script = ExtResource("4_gdh8j")
 
+[node name="ithinklikebenfranklinorsomeonelikethatinventedthisthing" type="PointLight2D" parent="doordoorfruit" unique_id=1246985168]
+color = Color(0.8117647, 0.8784314, 1, 1)
+texture = SubResource("GradientTexture2D_afvd3")
+
 [node name="thebathroomwallismycanvas" type="CanvasLayer" parent="." unique_id=643516387]
 
 [node name="andmypoopismypaint" type="Label" parent="thebathroomwallismycanvas" unique_id=1630664287]
@@ -192,7 +200,7 @@ offset_left = 20.0
 offset_top = 20.0
 offset_right = 60.0
 offset_bottom = 100.0
-theme_override_colors/font_color = Color(0.48828125, 0.48828125, 0.48828125, 1)
+theme_override_colors/font_color = Color(0.8203125, 0.8203125, 0.8203125, 1)
 theme_override_font_sizes/font_size = 32
 script = ExtResource("6_gdh8j")
 
@@ -202,13 +210,13 @@ script = ExtResource("7_gk83e")
 [node name="parallaxsoundsliketylenol" type="Parallax2D" parent="." unique_id=1968341547]
 script = ExtResource("8_afvd3")
 speed = 0.2
-shade = Color(0.17254902, 0.22745098, 0.4, 1)
+shade = Color(0.38039216, 0.49019608, 0.72156864, 1)
 layer_order = -20
 
-[node name="parallaxsoundsliketylenol2" type="Parallax2D" parent="." unique_id=663375470]
+[node name="moreparallaxforme" type="Parallax2D" parent="." unique_id=663375470]
 script = ExtResource("8_afvd3")
 speed = 0.5
-shade = Color(0.11764706, 0.15294118, 0.2784314, 1)
+shade = Color(0.2509804, 0.30980393, 0.47843137, 1)
 tallest = 260
 
 [node name="modulatemyorangejuiceintake" type="CanvasModulate" parent="." unique_id=128449444]
