@@ -9,7 +9,7 @@ func start_job(level, scene):
 		msg.text = "You're way too tired for this bs, go to sleep"
 		return
 	Whyjoboverfun.monsterjuiced -= 40
-	get_tree().change_scene_to_file(scene)
+	imfadingaway.go(scene)
 
 func _on_mmmyummy_45_dollars_pressed() -> void:
 	start_job(1, "res://dishes.tscn")
@@ -25,4 +25,4 @@ func _on_mmmyummyfloatingwheelbarrow_pressed() -> void:
 # (fixed on 27/12/26 ) fix the coming soon part and build the damn minigames
 #looking back as im rebuilding lmao
 func _on_cowardswayout_pressed() -> void:
-	get_tree().change_scene_to_file("res://roadkill.tscn")
+	imfadingaway.go("res://roadkill.tscn")

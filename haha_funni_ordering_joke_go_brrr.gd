@@ -5,7 +5,7 @@ func _ready():
 
 
 func _on_play_chess_alr_pressed() -> void:
-	get_tree().change_scene_to_file("res://10hrsofpurgatory.tscn")
+	imfadingaway.go("res://10hrsofpurgatory.tscn")
 
 
 func _on_dont_know_larp_it_pressed() -> void:

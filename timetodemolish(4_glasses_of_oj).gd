@@ -52,7 +52,7 @@ func finish(pay):
 	else:
 		words = "What? You want appreciation for doing your own job?"
 	Whyjoboverfun.newsnewsreadallaboutit = words + " ( +$" + str(pay) + ")"
-	get_tree().change_scene_to_file("res://main_course.tscn")
+	imfadingaway.go("res://main_course.tscn")
 
 func _process(_delta):
 	var mouse = get_global_mouse_position()

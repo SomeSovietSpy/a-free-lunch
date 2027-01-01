@@ -23,10 +23,10 @@ func thisistheendgame(words):
 func _on_jobjobjob_pressed() -> void:
 	if game_over_boohoo:
 		Whyjoboverfun.phoenix()
-		get_tree().change_scene_to_file("res://haha_funni_ordering_joke_go_brrr.tscn")
+		imfadingaway.go("res://haha_funni_ordering_joke_go_brrr.tscn")
 		return
 	Whyjoboverfun.street_x = 1675
-	get_tree().change_scene_to_file("res://roadkill.tscn")
+	imfadingaway.go("res://roadkill.tscn")
 
 func _on_mimimimi_pressed():
 	if Whyjoboverfun.day == Whyjoboverfun.deadline:

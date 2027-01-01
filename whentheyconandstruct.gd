@@ -23,7 +23,7 @@ func next_load():
 		else:
 			words = "If you're expecting praise because I gave it to you when you were washing dishes, it was only because I had some pity for you then."
 		Whyjoboverfun.newsnewsreadallaboutit = words + " ( +$" + str(oohmoolahmoolah) + ")"
-		get_tree().change_scene_to_file("res://main_course.tscn")
+		imfadingaway.go("res://main_course.tscn")
 		return
 	Whyjoboverfun.sorts_left -= 1
 	done = 0

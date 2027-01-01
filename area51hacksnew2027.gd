@@ -37,4 +37,4 @@ func _input(event):
 			return
 		if needs_boss:
 			Whyjoboverfun.street_x = position.x
-		get_tree().change_scene_to_file(goes_to)
+		imfadingaway.go(goes_to)
