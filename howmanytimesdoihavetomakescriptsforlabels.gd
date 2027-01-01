@@ -14,3 +14,6 @@ func _ready():
 	custom_minimum_size.x = 600
 	grow_horizontal = Control.GROW_DIRECTION_BOTH
 	set_anchors_and_offsets_preset(Control.PRESET_CENTER_TOP, Control.PRESET_MODE_MINSIZE, 20)
+
+func _process(_delta):
+	visible = text != ""
