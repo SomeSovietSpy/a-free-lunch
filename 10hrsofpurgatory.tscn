@@ -6,12 +6,25 @@
 [ext_resource type="Script" uid="uid://scl2qy4vu0bk" path="res://thelabelfeelsbonita.gd" id="3_4ahyq"]
 [ext_resource type="Script" uid="uid://cfqpk7sksu5xq" path="res://johnfromgarfield.gd" id="3_kwrn7"]
 [ext_resource type="Script" uid="uid://c1w8f17fcc8dp" path="res://area51hacksnew2027.gd" id="4_cydij"]
+[ext_resource type="Script" uid="uid://cmh7ams86m5bi" path="res://morenodescript.gd" id="7_l3u4j"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_t6skw"]
 size = Vector2(2000, 60)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8yenu"]
 size = Vector2(80, 80)
+
+[sub_resource type="Gradient" id="Gradient_gk83e"]
+offsets = PackedFloat32Array(0, 0.9516129)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_l3u4j"]
+gradient = SubResource("Gradient_gk83e")
+width = 512
+height = 512
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5063694)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kwrn7"]
 size = Vector2(80, 120)
@@ -78,6 +91,10 @@ offset_bottom = -33.0
 text = "Press E to talk"
 script = ExtResource("3_4ahyq")
 
+[node name="mmmphotons" type="PointLight2D" parent="helpfulguy" unique_id=782854805]
+color = Color(1, 0.9959854, 0.31195647, 1)
+texture = SubResource("GradientTexture2D_l3u4j")
+
 [node name="thesepicsaregoingtomystatus" type="Camera2D" parent="." unique_id=1940425472]
 position = Vector2(576, 500)
 
@@ -106,6 +123,10 @@ theme_override_font_sizes/font_size = 32
 text = "Press E to Exit "
 script = ExtResource("3_4ahyq")
 
+[node name="mothslovethisstuff" type="PointLight2D" parent="area51" unique_id=1657291320]
+color = Color(1, 0.5411765, 0.12156863, 1)
+texture = SubResource("GradientTexture2D_l3u4j")
+
 [node name="kris_slowed+reverb" type="CharacterBody2D" parent="." unique_id=1364445995]
 position = Vector2(200, 500)
 script = ExtResource("1_lbset")
@@ -119,3 +140,13 @@ offset_top = -40.0
 offset_right = 20.0
 offset_bottom = 40.0
 color = Color(1, 0.14058948, 0.14805025, 1)
+
+[node name="pointonmylighttilli2d_slowed+reverb" type="PointLight2D" parent="kris_slowed+reverb" unique_id=2141170788]
+color = Color(0.8117647, 0.8784314, 1, 1)
+texture = SubResource("GradientTexture2D_l3u4j")
+
+[node name="nodemorelikemode" type="Node2D" parent="." unique_id=643651555]
+script = ExtResource("7_l3u4j")
+
+[node name="modulationinconsumption" type="CanvasModulate" parent="." unique_id=1898081570]
+color = Color(0.56078434, 0.60784316, 0.76862746, 1)
