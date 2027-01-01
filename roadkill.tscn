@@ -6,12 +6,26 @@
 [ext_resource type="Script" uid="uid://scl2qy4vu0bk" path="res://thelabelfeelsbonita.gd" id="4_gdh8j"]
 [ext_resource type="Script" uid="uid://c1w8f17fcc8dp" path="res://area51hacksnew2027.gd" id="5_jj6sr"]
 [ext_resource type="Script" uid="uid://bfsbiu0ylky8i" path="res://pooplabel.gd" id="6_gdh8j"]
+[ext_resource type="Script" uid="uid://dplj65rpgu6qo" path="res://yummyparallaxscroll.gd" id="7_gk83e"]
+[ext_resource type="Script" uid="uid://chif1crjmnxjd" path="res://oohnewparallaxscript.gd" id="8_afvd3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_t6skw"]
 size = Vector2(4400, 60)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4f3h7"]
 size = Vector2(40, 80)
+
+[sub_resource type="Gradient" id="Gradient_gk83e"]
+offsets = PackedFloat32Array(0, 0.9516129)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_afvd3"]
+gradient = SubResource("Gradient_gk83e")
+width = 512
+height = 512
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5063694)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gk83e"]
 size = Vector2(80, 80)
@@ -56,6 +70,10 @@ limit_top = 176
 limit_right = 4000
 limit_bottom = 824
 position_smoothing_enabled = true
+
+[node name="pointatmylighttilli2d" type="PointLight2D" parent="kris" unique_id=901957427]
+color = Color(0.8117647, 0.8784314, 1, 1)
+texture = SubResource("GradientTexture2D_afvd3")
 
 [node name="building1legoset" type="ColorRect" parent="." unique_id=1699429914]
 offset_left = 300.0
@@ -111,6 +129,10 @@ offset_right = 248.0
 offset_bottom = -33.0
 text = "Press E to talk"
 script = ExtResource("4_gdh8j")
+
+[node name="pointatmylighttilli2d" type="PointLight2D" parent="bossbaby" unique_id=1588258731]
+color = Color(1, 0.7019608, 0.36078432, 1)
+texture = SubResource("GradientTexture2D_afvd3")
 
 [node name="theareaofatriangleishalfintobaseintoheight" type="Area2D" parent="." unique_id=1946842343]
 position = Vector2(1675, 510)
@@ -170,6 +192,24 @@ offset_left = 20.0
 offset_top = 20.0
 offset_right = 60.0
 offset_bottom = 100.0
-theme_override_colors/font_color = Color(0.0859375, 0.0859375, 0.0859375, 1)
+theme_override_colors/font_color = Color(0.48828125, 0.48828125, 0.48828125, 1)
 theme_override_font_sizes/font_size = 32
 script = ExtResource("6_gdh8j")
+
+[node name="parallaxdesktopsref" type="Parallax2D" parent="." unique_id=1295390003]
+script = ExtResource("7_gk83e")
+
+[node name="parallaxsoundsliketylenol" type="Parallax2D" parent="." unique_id=1968341547]
+script = ExtResource("8_afvd3")
+speed = 0.2
+shade = Color(0.17254902, 0.22745098, 0.4, 1)
+layer_order = -20
+
+[node name="parallaxsoundsliketylenol2" type="Parallax2D" parent="." unique_id=663375470]
+script = ExtResource("8_afvd3")
+speed = 0.5
+shade = Color(0.11764706, 0.15294118, 0.2784314, 1)
+tallest = 260
+
+[node name="modulatemyorangejuiceintake" type="CanvasModulate" parent="." unique_id=128449444]
+color = Color(0.3180469, 0.35031253, 0.4609375, 1)
