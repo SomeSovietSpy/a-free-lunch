@@ -35,6 +35,9 @@ func _physics_process(delta):
 
 	if direction !=0:
 		sprite.flip_h = direction < 0
+		sprite.play("heyimwalkinghere")
+	else:
+		sprite.play("idleofman")
 	velocity.x = direction * SPEED
 	move_and_slide()
 	position.x = clamp(position.x, 20, street_length - 20)

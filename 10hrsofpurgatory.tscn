@@ -7,6 +7,7 @@
 [ext_resource type="Script" uid="uid://cfqpk7sksu5xq" path="res://johnfromgarfield.gd" id="3_kwrn7"]
 [ext_resource type="Script" uid="uid://c1w8f17fcc8dp" path="res://area51hacksnew2027.gd" id="4_cydij"]
 [ext_resource type="Texture2D" uid="uid://b67dacpvkuo4q" path="res://player_idle.png" id="7_ce7as"]
+[ext_resource type="Texture2D" uid="uid://diu6av1b8jirm" path="res://player_walk.png" id="7_cncsa"]
 [ext_resource type="Script" uid="uid://cmh7ams86m5bi" path="res://morenodescript.gd" id="7_l3u4j"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_t6skw"]
@@ -33,6 +34,38 @@ size = Vector2(80, 120)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4f3h7"]
 size = Vector2(40, 80)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_p4m4i"]
+atlas = ExtResource("7_cncsa")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nwxrh"]
+atlas = ExtResource("7_cncsa")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ifhq4"]
+atlas = ExtResource("7_cncsa")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7q4el"]
+atlas = ExtResource("7_cncsa")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ww5ei"]
+atlas = ExtResource("7_cncsa")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j645v"]
+atlas = ExtResource("7_cncsa")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aoydj"]
+atlas = ExtResource("7_cncsa")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vm4rr"]
+atlas = ExtResource("7_cncsa")
+region = Rect2(448, 0, 64, 64)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_aopav"]
 atlas = ExtResource("7_ce7as")
 region = Rect2(0, 0, 64, 64)
@@ -49,8 +82,37 @@ region = Rect2(128, 0, 64, 64)
 atlas = ExtResource("7_ce7as")
 region = Rect2(192, 0, 64, 64)
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_cncsa"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_hf3e3"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p4m4i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nwxrh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ifhq4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7q4el")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ww5ei")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j645v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aoydj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vm4rr")
+}],
+"loop": 1,
+"name": &"heyimwalkinghere",
+"speed": 10.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_aopav")
@@ -187,8 +249,8 @@ texture = SubResource("GradientTexture2D_l3u4j")
 [node name="oohnaoyazeninmaxxing" type="AnimatedSprite2D" parent="kris_slowed+reverb" unique_id=1130558021]
 position = Vector2(0, -8)
 scale = Vector2(1.5, 1.5)
-sprite_frames = SubResource("SpriteFrames_cncsa")
-animation = &"idleofman"
+sprite_frames = SubResource("SpriteFrames_hf3e3")
+animation = &"heyimwalkinghere"
 autoplay = "idleofman"
 
 [node name="nodemorelikemode" type="Node2D" parent="." unique_id=643651555]
