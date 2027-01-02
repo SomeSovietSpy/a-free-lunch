@@ -34,6 +34,7 @@ func _on_gunk_cleaned():
 	gunk_survived -= 1
 	if gunk_survived == 0:
 		plates += 1
+		timetoparty.play("jobwelldone")
 		if plates == 5:
 			finish()
 		else:

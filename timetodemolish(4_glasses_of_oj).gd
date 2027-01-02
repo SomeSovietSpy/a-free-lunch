@@ -81,6 +81,7 @@ func crush(car):
 	car.queue_free()
 	if car == target_me:
 		crushed += 1
+		timetoparty.play("jobwelldone")
 		if crushed == 3:
 			finish(55)
 		else:
@@ -89,3 +90,4 @@ func crush(car):
 		Whyjoboverfun.cashcow = max(0, Whyjoboverfun.cashcow - 15)
 		$thatonestorewiththebigredball.text = "You demolished the WRONG CAR! Say goodbye to $15! Crush: " + CAR_NAMES[str(target_me.name)]
 		oopsiessillyme += 1
+		timetoparty.play("error")

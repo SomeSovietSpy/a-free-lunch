@@ -37,4 +37,5 @@ func _input(event):
 			return
 		if needs_boss:
 			Whyjoboverfun.street_x = position.x
+		timetoparty.play("door")
 		imfadingaway.go(goes_to)

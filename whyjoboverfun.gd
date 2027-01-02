@@ -66,6 +66,7 @@ func tidy(node):
 	if node is Button:
 		node.custom_minimum_size.x = 320
 		node.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+		node.pressed.connect(timetoparty.play.bind("click"))
 	elif node is Label and list.get_parent() is CenterContainer:
 		node.custom_minimum_size = Vector2(700, 80)
 		node.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
