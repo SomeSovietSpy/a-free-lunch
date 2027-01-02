@@ -7,6 +7,15 @@ var done = 0
 var oohmoolahmoolah = 0
 
 func _ready():
+	$helpmepls.text = "Press A for Junk           Press D for Materials"
+	$helpmepls.position = Vector2(0, 580)
+	$helpmepls.size = Vector2(1152, 40)
+	$helpmepls.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	$invent_my_ory.position = Vector2(0, 260)
+	$invent_my_ory.size = Vector2(1152, 100)
+	$invent_my_ory.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	$invent_my_ory.add_theme_font_size_override("font_size", 80)
+	$wheelthebarrow.color = Color("c0392b")
 	$im_in_2_secs.timeout.connect(next_load)
 	next_load()
 
