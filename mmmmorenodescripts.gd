@@ -1,4 +1,4 @@
-extends Node2D
+extends WidowMaker
 
 var rain = []
 
@@ -13,13 +13,6 @@ func _ready():
 	add_box(130, 420, 300, 30, Color("8fa0c0"))
 	add_box(135, 405, 70, 25, Color("e0e4ee"))
 
-func add_box(x, y, w, h, color):
-	var b = ColorRect.new()
-	b.position = Vector2(x, y)
-	b.size = Vector2(w, h)
-	b.color = color
-	add_child(b)
-	return b
 
 func _process(delta):
 	for drop in rain:

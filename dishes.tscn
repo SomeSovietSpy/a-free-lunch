@@ -1,8 +1,9 @@
 [gd_scene format=3 uid="uid://dgnjgg8rsjt1s"]
 
 [ext_resource type="Script" uid="uid://dicbbk25f5prp" path="res://cleamthemalr.gd" id="1_fehs5"]
+[ext_resource type="Script" uid="uid://c0ryhcpcn4klc" path="res://kitchenfloortileslookyummy.gd" id="2_phmrg"]
 
-[node name="Dishes" type="Control" unique_id=659384536]
+[node name="iguessididnthaveajokeforthisone" type="Control" unique_id=659384536]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -10,6 +11,9 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_fehs5")
+
+[node name="blueholesun" type="Node2D" parent="." unique_id=1624671236]
+script = ExtResource("2_phmrg")
 
 [node name="mmmplasticplate" type="ColorRect" parent="." unique_id=972363142]
 layout_mode = 0

@@ -1,4 +1,4 @@
-extends Node2D
+extends WidowMaker
 
 const SKY = Color("1c2a5c")
 const WALL = Color("5a678f")
@@ -13,13 +13,7 @@ func _ready():
 	for i in 5:
 		add_box(i * 278, 230, 40, 200, WALL)
 
-func add_box(x, y, w, h, color):
-	var b = ColorRect.new()
-	b.position = Vector2(x, y)
-	b.size = Vector2(w, h)
-	b.color = color
-	add_child(b)
-	return b
+
 
 func _process(delta):
 	plane.position.x += 120 * delta

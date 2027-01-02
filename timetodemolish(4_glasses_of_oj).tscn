@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cp8agstd0k2lq"]
 
 [ext_resource type="Script" uid="uid://cmhjh70fnfke7" path="res://timetodemolish(4_glasses_of_oj).gd" id="1_4e4qa"]
+[ext_resource type="Script" uid="uid://y74rq0xjjd57" path="res://thisisalsogettingrepetitiveaswell.gd" id="2_d2erm"]
 
 [node name="timetodemolish(4_glasses_of_OJ)" type="Control" unique_id=14786692]
 layout_mode = 3
@@ -10,6 +11,9 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_4e4qa")
+
+[node name="mylipsafterieattheominousbluegem" type="Node2D" parent="." unique_id=595389230]
+script = ExtResource("2_d2erm")
 
 [node name="thatonestorewiththebigredball" type="Label" parent="." unique_id=724132308]
 layout_mode = 0

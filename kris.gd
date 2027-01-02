@@ -19,6 +19,7 @@ func _physics_process(delta):
 	
 	if Whyjoboverfun.freespeech:
 		velocity.x = 0
+		sprite.play("idleofman")
 		move_and_slide()
 		return
 	
