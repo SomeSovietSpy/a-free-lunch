@@ -41,7 +41,7 @@ func phoenix():
 	street_x = 200
 	newsnewsreadallaboutit = ""
 
-func _ready():
+func _enter_tree():
 	var theme = ThemeDB.get_project_theme()
 	theme.set_stylebox("normal", "Button", make_box("1b2444", "7f93c9"))
 	theme.set_stylebox("hover", "Button", make_box("2c3a66", "ff8a1f"))
@@ -49,3 +49,25 @@ func _ready():
 	theme.set_stylebox("disabled", "Button", make_box("15181f", "3a3f4c"))
 	theme.set_stylebox("focus", "Button", StyleBoxEmpty.new())
 	get_tree().node_added.connect(tidy)
+
+func make_box(inside, edge):
+	var box = StyleBoxFlat.new()
+	box.bg_color = Color(inside)
+	box.border_color = Color(edge)
+	box.set_border_width_all(3)
+	box.set_corner_radius_all(8)
+	box.set_content_margin_all(12)
+	return box
+
+func tidy(node):
+	var list = node.get_parent()
+	if not list is VBoxContainer:
+		return
+	if node is Button:
+		node.custom_minimum_size.x = 320
+		node.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+	elif node is Label and list.get_parent() is CenterContainer:
+		node.custom_minimum_size = Vector2(700, 80)
+		node.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		node.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		node.vertical_alignment = VERTICAL_ALIGNMENT_CENTER

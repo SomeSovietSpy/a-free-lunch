@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://b103hailtruxy" path="res://main.gd" id="1_ig7tw"]
 [ext_resource type="Script" uid="uid://dpxijb40rt3hi" path="res://howmanytimesdoihavetomakescriptsforlabels.gd" id="2_7e2g6"]
+[ext_resource type="Script" uid="uid://cdysprn7wuwi1" path="res://mmmmorenodescripts.gd" id="2_78g7f"]
 
 [node name="thisoneaswell_lookatlabelforref" type="Control" unique_id=59190305]
 layout_mode = 3
@@ -11,6 +12,9 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ig7tw")
+
+[node name="bluenodegobrr" type="Node2D" parent="." unique_id=2024148695]
+script = ExtResource("2_78g7f")
 
 [node name="manwasijustlazyhere" type="VBoxContainer" parent="." unique_id=1572716805]
 layout_mode = 0
