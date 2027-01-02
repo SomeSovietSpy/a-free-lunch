@@ -11,6 +11,7 @@ var freespeech = false
 var refused_boss = false
 var street_x = 200
 var newsnewsreadallaboutit = ""
+var itsawonderfuldayforchess = 0
 
 func say(words):
 	if themanwhospeaksinhands:
@@ -39,3 +40,4 @@ func phoenix():
 	refused_boss = false
 	street_x = 200
 	newsnewsreadallaboutit = ""
+	itsawonderfuldayforchess = 0
