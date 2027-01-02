@@ -40,4 +40,12 @@ func phoenix():
 	refused_boss = false
 	street_x = 200
 	newsnewsreadallaboutit = ""
-	
+
+func _ready():
+	var theme = ThemeDB.get_project_theme()
+	theme.set_stylebox("normal", "Button", make_box("1b2444", "7f93c9"))
+	theme.set_stylebox("hover", "Button", make_box("2c3a66", "ff8a1f"))
+	theme.set_stylebox("pressed", "Button", make_box("0b1020", "ff8a1f"))
+	theme.set_stylebox("disabled", "Button", make_box("15181f", "3a3f4c"))
+	theme.set_stylebox("focus", "Button", StyleBoxEmpty.new())
+	get_tree().node_added.connect(tidy)

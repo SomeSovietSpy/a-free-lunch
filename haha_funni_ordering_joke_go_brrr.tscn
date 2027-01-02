@@ -37,7 +37,7 @@ text = "How to Play?"
 
 [node name="will help me go to japan" type="Label" parent="why ts look like mc crafting table/when they v on my box so i container" unique_id=2029144700]
 layout_mode = 2
-text = "Help"
+text = "Use WASD or Arrow Keys and Space to move."
 
 [connection signal="pressed" from="why ts look like mc crafting table/when they v on my box so i container/play chess alr" to="." method="_on_play_chess_alr_pressed"]
 [connection signal="pressed" from="why ts look like mc crafting table/when they v on my box so i container/dont know? larp it" to="." method="_on_dont_know_larp_it_pressed"]
