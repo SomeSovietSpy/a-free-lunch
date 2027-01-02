@@ -21,6 +21,7 @@ Whyjoboverfun="*uid://5b18x7ld75n2"
 DialogueManager="*res://addons/dialogue_manager/dialogue_manager.gd"
 imfadingaway="*uid://d362j48ypdrst"
 timetoparty="*uid://rxjo2rn88kgg"
+pausemyheartbeat="*uid://dpbnfcir5g2t1"
 
 [dialogue_manager]
 
